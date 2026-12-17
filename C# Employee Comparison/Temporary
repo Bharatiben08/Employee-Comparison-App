@@ -1,0 +1,24 @@
+# Employee Comparison Console App
+
+A C# console application demonstrating operator overloading (`==` and `!=`) on a custom `Employee` class to compare objects by their `Id` property.
+
+## Project Structure
+
+- `Employee.cs` — Defines the `Employee` class (`Id`, `FirstName`, `LastName`), overloads the `==` and `!=` operators by comparing `Id`, and overrides `Equals` and `GetHashCode` to keep equality behavior consistent.
+- `Program.cs` — Instantiates two `Employee` objects, compares them using `==` and `!=`, and prints the results to the console.
+
+## How to Run
+
+1. Open a terminal in the project root directory.
+2. Run the application:
+
+   dotnet run
+
+## Example Output
+
+Employee 1: Alice Johnson (ID: 101)
+Employee 2: Bob Smith (ID: 101)
+Are they equal (==)? True
+Are they NOT equal (!=)? False
+
+Press any key to exit...
